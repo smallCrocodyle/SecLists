@@ -1,3 +1,4 @@
+root:password
 root:calvin
 root:root
 root:toor
@@ -23,7 +24,6 @@ fwupgrade:fwupgrade
 root:rootpasswd
 admin:password
 root:timeserver
-admin:password
 admin:motorola
 cloudera:cloudera
 root:p@ck3tf3nc3
@@ -119,3 +119,18 @@ root:7ujMko0admin
 root:7ujMko0vizxv
 root:Zte521
 root:zlxx.
+root:compass
+hacker:compass
+samurai:samurai
+ubuntu:ubuntu
+root:openvpnas
+misp:Password1234
+root:wazuh
+student:password123
+root:roottoor
+centos:reverse
+root:reverse
+zyfwp:PrOw!aN_fXp
+manage:!manage
+monitor:!monitor
+padmin:padmin
